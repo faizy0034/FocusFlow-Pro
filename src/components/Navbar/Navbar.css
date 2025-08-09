@@ -1,0 +1,123 @@
+/* ==== Navbar Container ==== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 1.5rem; /* smaller default height */
+ background-color: #0f172a;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25); /* subtle depth */
+}
+
+/* ==== Logo ==== */
+.navbar-logo a {
+  color: #00bcd4;
+  text-decoration: none;
+  font-size: 1.6rem; /* slightly smaller for balance */
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.navbar-logo a:hover {
+  color: #00e5ff;
+}
+
+/* ==== Hamburger Icon ==== */
+.menu-icon {
+  display: none;
+  font-size: 1.6rem; /* balanced with smaller height */
+  cursor: pointer;
+  color: #fff;
+  z-index: 1100; /* Above mobile menu */
+}
+
+/* ==== Desktop Nav Links ==== */
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #00bcd4;
+}
+
+/* Active link style */
+.nav-link.active {
+  color: #00bcd4;
+  font-weight: 600;
+}
+
+/* ==== Auth Button ==== */
+.auth-btn {
+  padding: 0.35rem 0.9rem;
+  background-color: #00bcd4;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.auth-btn:hover {
+  background-color: #0097a7;
+}
+
+/* ==== Mobile Menu ==== */
+.mobile-menu {
+  position: fixed;
+  top: 0px;
+  right: 0;
+  height: 500px;
+  width: 70%;
+  margin: auto;
+  background-color: #1c1c1c;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+  z-index: 1000;
+}
+
+.mobile-menu a {
+  color: #fff;
+  font-size: 1.1rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.mobile-menu a:hover {
+  color: #00bcd4;
+}
+
+/* ==== Responsive Styles ==== */
+@media (max-width: 768px) {
+
+  .navbar-logo a {
+    font-size: 1.4rem; /* smaller text for mobile */
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+  }
+}
+
